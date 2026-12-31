@@ -459,6 +459,13 @@ Copyright © 2026 **LAMDev x DaLyMMO.com**.
 Distributed under the **MIT License**. See [`LICENSE`](https://github.com/leanhminh2104/locketlam/blob/main/LICENSE) for more information.
 
 ---
+
+## ⚠️ Disclaimer
+
+This library is an unofficial, reverse-engineered project created for educational and developer interoperability purposes. It is **not** endorsed by, associated with, or affiliated with Locket Camera, Inc. Please use this tool responsibly and respect Locket Camera's terms of service and community guidelines.
+
+---
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=leanhminh2104%2Flocketlam&type=date&legend=top-left">
@@ -468,7 +475,4 @@ Distributed under the **MIT License**. See [`LICENSE`](https://github.com/leanhm
    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=leanhminh2104/locketlam&type=date&legend=top-left" />
  </picture>
 </a>
----
-## ⚠️ Disclaimer
 
-This library is an unofficial, reverse-engineered project created for educational and developer interoperability purposes. It is **not** endorsed by, associated with, or affiliated with Locket Camera, Inc. Please use this tool responsibly and respect Locket Camera's terms of service and community guidelines.
